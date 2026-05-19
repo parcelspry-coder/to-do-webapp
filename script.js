@@ -1,0 +1,20 @@
+const addButton = document.getElementById("addButton");
+const taskInput = document.getElementById("taskInput");
+const taskList = document.getElementById("taskList");
+
+addButton.onclick = function () {
+
+  const taskText = taskInput.value;
+
+  if (taskText === "") {
+    return;
+  }
+
+  const li = document.createElement("li");
+
+  li.textContent = taskText;
+
+  taskList.appendChild(li);
+
+  taskInput.value = "";
+};
